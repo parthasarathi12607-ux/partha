@@ -1,0 +1,131 @@
+{
+  "personalInfo": {
+    "fullName": "Alex Vance",
+    "jobTitle": "Senior Full Stack & AI Engineer",
+    "email": "alex.vance@example.com",
+    "phone": "+1 (555) 234-5678",
+    "location": "San Francisco, CA",
+    "website": "https://alexvance.dev",
+    "linkedin": "linkedin.com/in/alexvance-dev",
+    "github": "github.com/alexvance"
+  },
+  "summary": "Innovative Senior Full Stack Engineer with 6+ years of experience architecting high-throughput distributed systems, scalable microservices, and AI-driven web applications. Proven track record of reducing latency by 45% and leading cross-functional teams to deliver enterprise SaaS products.",
+  "experiences": [
+    {
+      "id": "exp-1",
+      "position": "Senior Software Engineer",
+      "company": "Apex Cloud Systems",
+      "location": "San Francisco, CA",
+      "startDate": "2023-01",
+      "endDate": "Present",
+      "current": true,
+      "highlights": [
+        "Architected real-time WebSocket messaging layer handling over 10M+ daily events with sub-50ms latency using Node.js, Redis, and Go.",
+        "Led migration of monolithic frontend codebase to Next.js 14 and TypeScript, cutting initial load time by 60% and raising Lighthouse performance score to 98.",
+        "Integrated OpenAI & Gemini LLM agent API pipelines for dynamic automated content generation, increasing user retention by 28%."
+      ]
+    },
+    {
+      "id": "exp-2",
+      "position": "Full Stack Engineer",
+      "company": "DataPulse Technologies",
+      "location": "Austin, TX",
+      "startDate": "2020-06",
+      "endDate": "2022-12",
+      "current": false,
+      "highlights": [
+        "Engineered responsive React/GraphQL analytics dashboards deployed to 150,000+ active enterprise business users.",
+        "Optimized PostgreSQL query execution plans and database indexing strategies, reducing dashboard query timeouts by 75%.",
+        "Implemented comprehensive CI/CD pipelines using GitHub Actions, Docker, and AWS ECS, boosting deployment velocity by 3x."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "degree": "B.S. in Computer Science & Artificial Intelligence",
+      "institution": "University of Texas at Austin",
+      "location": "Austin, TX",
+      "startDate": "2016",
+      "endDate": "2020",
+      "gpa": "3.88 / 4.00 (Magna Cum Laude)"
+    }
+  ],
+  "skillCategories": [
+    {
+      "id": "cat-1",
+      "category": "Languages & Core",
+      "skills": [
+        "TypeScript",
+        "JavaScript (ESNext)",
+        "Python",
+        "Go",
+        "HTML5/CSS3",
+        "SQL"
+      ]
+    },
+    {
+      "id": "cat-2",
+      "category": "Frameworks & Frontend",
+      "skills": [
+        "React 18",
+        "Next.js",
+        "Vite",
+        "Node.js",
+        "Express",
+        "Tailwind CSS",
+        "Redux Toolkit"
+      ]
+    },
+    {
+      "id": "cat-3",
+      "category": "Backend & Cloud",
+      "skills": [
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "Kubernetes",
+        "AWS (S3, Lambda, ECS)",
+        "GraphQL",
+        "REST APIs"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "PromptCraft AI Platform",
+      "role": "Creator & Lead Developer",
+      "link": "github.com/alexvance/promptcraft-ai",
+      "description": "Open-source web workbench for engineering, benchmarking, and streaming LLM prompt workflows with embedded evaluation metrics.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Tailwind",
+        "OpenAI API"
+      ]
+    },
+    {
+      "id": "proj-2",
+      "title": "Distributed Event Bus",
+      "role": "Core Contributor",
+      "link": "github.com/alexvance/eventbus-go",
+      "description": "Lightweight high-concurrency event publishing engine built in Go with built-in persistent disk queues.",
+      "technologies": [
+        "Go",
+        "gRPC",
+        "Protobuf",
+        "Docker"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-1",
+      "name": "AWS Certified Solutions Architect – Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2023"
+    }
+  ]
+}
